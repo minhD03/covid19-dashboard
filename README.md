@@ -19,22 +19,22 @@ The dashboard aims to answer these questions:
 - Which countries have the highest case fatality rates and are these outliers explained by testing gaps, healthcare capacity or reporting differences?
   
 ## 2) Data Model: 
-![alt text]()
+![alt text](https://github.com/minhD03/covid19-dashboard/blob/2208e6f706657553063479bc346e112de76b3969/images/diagram-2.jpg)
 
 Using Cases and Deaths record; testing and hospital admissions datasets, I combined it with my dim date to easier navigate the dashboard.
 
 In covid19 project, I have used Azure Data Factory to Import data from ECDC using HTTP import and population dataset, followed by ingesting it into Azure Data Lake Gen 2. Using both Databricks and Azure Data Flow, I applied transformation to all 3 files and store it in Azure SQL Database as my Data Warehouse before using Power BI to take data from there:
-![alt text]()
+![alt text](https://github.com/minhD03/covid19-dashboard/blob/2208e6f706657553063479bc346e112de76b3969/images/diagram-1.jpg)
 
 For further detaails about transformation steps in Azure Data Factory, I have attached my Databricks transformation code and the steps for Cases and Deaths, Hosiptal Admissions and Testing below:
 
-![alt text]()
-![alt text]()
-![alt text]()
+![alt text](https://github.com/minhD03/covid19-dashboard/blob/2208e6f706657553063479bc346e112de76b3969/images/transform-1.jpg)
+![alt text](https://github.com/minhD03/covid19-dashboard/blob/2208e6f706657553063479bc346e112de76b3969/images/transform-2.jpg)
+![alt text](https://github.com/minhD03/covid19-dashboard/blob/2208e6f706657553063479bc346e112de76b3969/images/transform-3.jpg)
 
 ## 3) Dashboard Pages:
-![alt text]()
-![alt text]()
+![alt text](https://github.com/minhD03/covid19-dashboard/blob/2208e6f706657553063479bc346e112de76b3969/images/dashboard-1.jpg)
+![alt text](https://github.com/minhD03/covid19-dashboard/blob/2208e6f706657553063479bc346e112de76b3969/images/dashboard-2.jpg)
 
 
 ## 4) Insights:
